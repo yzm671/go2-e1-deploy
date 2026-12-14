@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.sh text eol=lf
+deploy/robots/go2/config/policy/e1_26700/** -text -filter
+*.onnx binary
+*.npz binary
+*.obj binary
