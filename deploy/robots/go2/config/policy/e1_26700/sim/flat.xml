@@ -1,0 +1,19 @@
+<mujoco model="Go2 flat">
+  <include file="go2.xml"/>
+  <statistic center="0 0 0.18" extent="2.6"/>
+  <visual>
+    <headlight ambient=".42 .44 .47" diffuse=".52 .53 .56" specular=".24 .24 .24"/>
+    <global offwidth="1280" offheight="720" fovy="35"/>
+    <quality shadowsize="1536" offsamples="2"/>
+    <rgba haze="0.70 0.75 0.79 1"/>
+  </visual>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1=".54 .66 .79" rgb2=".86 .89 .93" width="512" height="3072"/>
+    <texture name="tile" type="2d" builtin="checker" mark="edge" rgb1=".72 .78 .82" rgb2=".66 .73 .79" markrgb=".46 .54 .62" width="512" height="512"/>
+    <material name="tile" texture="tile" texuniform="true" texrepeat="1 1" reflectance="0" specular="0.06" shininess="0.12"/>
+  </asset>
+  <worldbody>
+    <light pos="1.5 -2 5" dir="-.3 .3 -1" directional="true" diffuse=".55 .55 .55"/>
+    <geom name="floor" type="plane" size="0 0 0.05" material="tile"/>
+  </worldbody>
+</mujoco>
