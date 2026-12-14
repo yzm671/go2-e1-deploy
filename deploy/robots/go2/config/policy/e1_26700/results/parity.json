@@ -1,0 +1,13 @@
+{
+  "checkpoint_sha256": "413cdbbca7ff1eff89ca5f8f0966132ef1d8dc2c01debb91f0e2c06321096344",
+  "deploy_sha256": "4c7d6870730b8eec504678eb7deaa727c1c9fbc9622224eb4e76e79e236091a7",
+  "traces_sha256": "e24fa1eb21b88dcd76cf303dd2d34faa68b3c6b198108d6f6d2b54ddc88f15cf",
+  "onnx_sha256": "1608070fbd090110d8434198a33d818339d801d81142275045f53567c764d03c",
+  "iteration": 26700,
+  "frames": 4080,
+  "cpu_action_max_abs": 8.344650268554688e-07,
+  "isaac_action_max_abs": 2.3245811462402344e-06,
+  "target_position_max_abs_rad": 5.811452865600586e-07,
+  "torch": "2.15.0+cpu",
+  "onnxruntime": "1.30.0"
+}
